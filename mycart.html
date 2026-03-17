@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MyShop</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+            <span class="cart-icon" onclick="toggleCart()">🛒 <span id="cartCount">0</span></span>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to MyShop</h2>
+        <p>Best products at the best prices</p>
+    </section>
+
+    <section class="products">
+        <div class="product-card" data-id="1" data-name="vivo" data-price="100">
+            <img src="https://m.media-amazon.com/images/I/61EscB6YhKL._SL1080_.jpg" alt="vivo">
+            <h3>vivo</h3>
+            <p>$<span class="price">100.00</span></p>
+            <button onclick="addToCart(1, 'vivo', 100)">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="2" data-name="samsung mobile" data-price="120">
+            <img src="https://www.top10mobileshop.com/images/top10mobiles.com/thumbnail/product/2024/08/250607926202408060926.jpg" alt="samsung">
+            <h3>samsung mobile</h3>
+            <p>$<span class="price">120.00</span></p>
+            <button onclick="addToCart(2, 'samsung mobile', 120)">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="3" data-name="realme mobile" data-price="80">
+            <img src="https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/304505_0_ujunv0.png" alt="realme">
+            <h3>realme mobile</h3>
+            <p>$<span class="price">80.00</span></p>
+            <button onclick="addToCart(3, 'realme mobile', 80)">Add to Cart</button>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cartItems"></div>
+            <div class="total">Total: $<span id="cartTotal">0.00</span></div>
+            <button onclick="checkout()" class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 MyShop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
